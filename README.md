@@ -1,0 +1,2 @@
+# concrete_defect_detection_yolo11_afpn_p345
+Auto-generated repository for concrete_defect_detection_yolo11_afpn_p345
